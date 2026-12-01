@@ -1,4 +1,4 @@
-# Bristol Predict - scheduled data update (free on GitHub Actions for public repos)
+# Bristol Predict - scheduled data update 
 #
 # What it does: reads the ADF&G run summary and the announcement list, saves
 # new data in backend/data, and commits it. Railway then redeploys the backend
