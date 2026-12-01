@@ -77,7 +77,7 @@ async function updateRunSummary() {
 async function updateAnnouncements() {
   console.log("📣 Announcements");
   const list = await listAnnouncements();
-  if (list.length === 0) throw new Error("ADF&G announcement list is empty");
+  if (list.length === 0) { console.log("   ✅ ADF&G announcement list is empty (off season). 0 new announcements"); return; }
 
   const stores = {};
   const storeFor = (year) => (stores[year] ||= loadAnnouncements(year));
